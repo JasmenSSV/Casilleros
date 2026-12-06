@@ -1,0 +1,35 @@
+{
+ "etapas": {
+  "Respondido": 27,
+  "Sin respuesta": 11,
+  "Asignado": 18,
+  "Calificado": 21,
+  "Nuevo": 9
+ },
+ "total": 86,
+ "huella_reglas": "fd23c8b7b0af3ceb2ccde0aa4a8a0f5450b6affcbb5903dde8ffd72d41a2164d",
+ "huella_mensajes": "b6537c1070b215a9162cd45ba9f286571324fbc1e686509f9379bb4e2ba8a949",
+ "duplicados": [
+  [
+   "L-077",
+   "L-069"
+  ]
+ ],
+ "hoy": {
+  "pasos": 62,
+  "hecho": 60,
+  "reintento": 1,
+  "fallo": 1
+ },
+ "pasos_hoy": 62,
+ "interes": {
+  "medio": 42,
+  "alto": 24,
+  "bajo": 20
+ },
+ "asesores": {
+  "Marta": 36,
+  "Camila": 35,
+  "Daniel": 15
+ }
+}

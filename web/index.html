@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casilleros</title>
+<meta name="description" content="Seguimiento de leads con reglas de clasificación y asignación, plantillas de WhatsApp y una bitácora de cada paso. Cada lead es un sobre y cada etapa, un casillero.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;700&family=Courier+Prime:wght@400;700&family=Zilla+Slab:wght@500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="salto" href="#contenido">Saltar al contenido</a>
+<div class="wrap">
+<header class="cab">
+<div>
+<div class="marca">Casilleros</div>
+<div class="k">Seguimiento de leads · modo de prueba · datos de ejemplo</div>
+</div>
+<div class="cab-der">
+<button type="button" class="chip" id="tema" aria-pressed="false">Tema oscuro</button>
+</div>
+</header>
+<nav class="tabs" aria-label="Secciones">
+<a href="#casilleros" data-ruta="casilleros">Casilleros</a>
+<a href="#ficha" data-ruta="ficha">Ficha</a>
+<a href="#reglas" data-ruta="reglas">Reglas</a>
+<a href="#bitacora" data-ruta="bitacora">Bitácora</a>
+<a href="#mensajes" data-ruta="mensajes">Mensajes</a>
+<a href="#metodo" data-ruta="metodo">Método</a>
+</nav>
+<main id="contenido" tabindex="-1"><p class="lead">Cargando los casilleros…</p></main>
+<div id="aviso" class="solo-lector" role="status" aria-live="polite"></div>
+<footer class="pie k">Todos los leads, nombres, teléfonos y correos son inventados. Nada de esta página envía mensajes ni llama a servicios externos.</footer>
+</div>
+<script src="nucleo.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
